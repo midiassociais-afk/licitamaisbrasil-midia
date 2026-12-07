@@ -1,0 +1,83 @@
+1
+00:00:00,400 --> 00:00:02,080
+Preencha à esquerda e
+
+2
+00:00:02,080 --> 00:00:03,120
+veja o documento
+
+3
+00:00:03,120 --> 00:00:04,670
+pronto à direita
+
+4
+00:00:05,020 --> 00:00:06,420
+Cada etapa abre em
+
+5
+00:00:06,420 --> 00:00:07,660
+tela dividida
+
+6
+00:00:07,660 --> 00:00:08,620
+com a prévia do
+
+7
+00:00:08,620 --> 00:00:09,860
+documento atualizada
+
+8
+00:00:09,860 --> 00:00:12,090
+enquanto você preenche
+
+9
+00:00:12,360 --> 00:00:13,560
+A trilha mostra a
+
+10
+00:00:13,560 --> 00:00:15,400
+situação de cada etapa
+
+11
+00:00:15,400 --> 00:00:16,840
+e avisa quando falta
+
+12
+00:00:16,840 --> 00:00:19,190
+algo antes de seguir
+
+13
+00:00:19,460 --> 00:00:20,660
+Na Administração do
+
+14
+00:00:20,660 --> 00:00:22,260
+Processo você vê o
+
+15
+00:00:22,260 --> 00:00:23,780
+resumo e o próximo
+
+16
+00:00:23,780 --> 00:00:25,570
+passo em destaque
+
+17
+00:00:25,920 --> 00:00:27,360
+Do planejamento ao
+
+18
+00:00:27,360 --> 00:00:28,560
+contrato
+
+19
+00:00:28,560 --> 00:00:29,840
+Peça uma demonstração
+
+20
+00:00:29,840 --> 00:00:31,040
+no site da Licita
+
+21
+00:00:31,040 --> 00:00:32,510
+Mais Brasil
