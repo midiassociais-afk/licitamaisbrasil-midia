@@ -1,0 +1,283 @@
+1
+00:00:00,400 --> 00:00:03,120
+Pesquisa de preços fraca vira problema no
+
+2
+00:00:03,120 --> 00:00:04,240
+controle
+
+3
+00:00:04,240 --> 00:00:06,720
+Veja como a nova pesquisa da Licita Mais
+
+4
+00:00:06,720 --> 00:00:08,750
+Brasil resolve isso
+
+5
+00:00:09,100 --> 00:00:12,620
+O valor estimado da contratação orienta todo o
+
+6
+00:00:12,620 --> 00:00:13,580
+processo
+
+7
+00:00:13,580 --> 00:00:16,460
+E pela Lei 14.133
+
+8
+00:00:16,460 --> 00:00:18,060
+artigo 23
+
+9
+00:00:18,060 --> 00:00:20,740
+ele precisa vir de uma pesquisa de preços
+
+10
+00:00:20,740 --> 00:00:22,490
+bem feita
+
+11
+00:00:22,760 --> 00:00:27,960
+A Instrução Normativa Seges 65 de 2021 pede
+
+12
+00:00:27,960 --> 00:00:29,320
+fontes de preço
+
+13
+00:00:29,320 --> 00:00:31,960
+método de cálculo e memória de cálculo
+
+14
+00:00:31,960 --> 00:00:34,070
+registrada no processo
+
+15
+00:00:34,420 --> 00:00:35,380
+Em regra
+
+16
+00:00:35,380 --> 00:00:38,580
+são necessários no mínimo três preços
+
+17
+00:00:38,580 --> 00:00:39,940
+Se não for possível
+
+18
+00:00:39,940 --> 00:00:43,410
+o órgão precisa justificar nos autos
+
+19
+00:00:43,680 --> 00:00:46,430
+Primeiro a base de dados
+
+20
+00:00:46,780 --> 00:00:49,820
+A Licita Mais Brasil mantém uma base própria
+
+21
+00:00:49,820 --> 00:00:52,620
+com compras publicadas no PNCP e no
+
+22
+00:00:52,620 --> 00:00:55,530
+Compras.gov.br
+
+23
+00:00:55,800 --> 00:00:58,880
+Você refina a busca pelos filtros:
+
+24
+00:00:58,880 --> 00:01:00,720
+estado modalidade
+
+25
+00:01:00,720 --> 00:01:03,430
+período e tipo de contratação
+
+26
+00:01:03,780 --> 00:01:07,170
+Agora o método de comparação
+
+27
+00:01:07,440 --> 00:01:10,640
+A busca converte embalagens pela descrição do
+
+28
+00:01:10,640 --> 00:01:11,520
+item
+
+29
+00:01:11,520 --> 00:01:15,147
+Assim você compara o preço da mesma quantidade
+
+30
+00:01:15,147 --> 00:01:18,350
+e não caixas de tamanhos diferentes
+
+31
+00:01:18,620 --> 00:01:21,740
+Variedades diferentes do mesmo produto ficam
+
+32
+00:01:21,740 --> 00:01:25,930
+separadas para um preço não distorcer o outro
+
+33
+00:01:26,200 --> 00:01:29,040
+Serviços também entram na comparação
+
+34
+00:01:29,040 --> 00:01:32,080
+e valores fora da curva são identificados para
+
+35
+00:01:32,080 --> 00:01:35,270
+você decidir se mantém ou descarta
+
+36
+00:01:35,620 --> 00:01:38,610
+Vamos às amostras de cada item
+
+37
+00:01:38,960 --> 00:01:41,840
+Cada item traz até cinco amostras
+
+38
+00:01:41,840 --> 00:01:45,710
+centradas na mediana dos preços encontrados
+
+39
+00:01:45,980 --> 00:01:48,700
+A busca começa pelo seu estado e pelos
+
+40
+00:01:48,700 --> 00:01:50,247
+estados vizinhos
+
+41
+00:01:50,247 --> 00:01:52,580
+para a referência refletir a realidade
+
+42
+00:01:52,580 --> 00:01:54,090
+regional
+
+43
+00:01:54,360 --> 00:01:56,950
+Agora ganhando tempo
+
+44
+00:01:57,300 --> 00:02:00,020
+Você pode pesquisar por planilha:
+
+45
+00:02:00,020 --> 00:02:02,740
+envia a lista de itens e a plataforma
+
+46
+00:02:02,740 --> 00:02:05,650
+busca os preços de todos de uma vez
+
+47
+00:02:06,000 --> 00:02:09,600
+Depois você revisa os resultados item a item
+
+48
+00:02:09,600 --> 00:02:10,840
+ou em massa
+
+49
+00:02:10,840 --> 00:02:14,430
+mantendo o controle sobre cada preço
+
+50
+00:02:14,780 --> 00:02:18,090
+Agora os casos especiais
+
+51
+00:02:18,440 --> 00:02:19,907
+Para medicamentos
+
+52
+00:02:19,907 --> 00:02:23,080
+a plataforma mostra o teto da CMED por
+
+53
+00:02:23,080 --> 00:02:27,990
+unidade na alíquota de ICMS do seu estado
+
+54
+00:02:28,260 --> 00:02:31,140
+A aba de análise traz o IPCA
+
+55
+00:02:31,140 --> 00:02:33,980
+os maiores fornecedores e os preços dos
+
+56
+00:02:33,980 --> 00:02:35,247
+estados vizinhos
+
+57
+00:02:35,247 --> 00:02:38,050
+para você decidir com contexto
+
+58
+00:02:38,320 --> 00:02:39,160
+Por fim
+
+59
+00:02:39,160 --> 00:02:40,430
+a entrega
+
+60
+00:02:40,780 --> 00:02:43,660
+Você gera o mapa de preços em Word
+
+61
+00:02:43,660 --> 00:02:45,460
+Excel ou PDF
+
+62
+00:02:45,460 --> 00:02:47,300
+incluindo cotações externas
+
+63
+00:02:47,300 --> 00:02:49,050
+quando necessário
+
+64
+00:02:49,400 --> 00:02:51,960
+E a pesquisa se integra ao Orçamento e
+
+65
+00:02:51,960 --> 00:02:54,200
+ao Plano de Contratações Anual
+
+66
+00:02:54,200 --> 00:02:55,990
+sem retrabalho
+
+67
+00:02:56,260 --> 00:02:59,060
+Quer ver a nova pesquisa de preços funcionando
+
+68
+00:02:59,060 --> 00:03:00,260
+no seu órgão?
+
+69
+00:03:00,260 --> 00:03:03,140
+Peça uma demonstração no site da Licita Mais
+
+70
+00:03:03,140 --> 00:03:04,100
+Brasil
+
+71
+00:03:04,100 --> 00:03:05,970
+Até o próximo vídeo
