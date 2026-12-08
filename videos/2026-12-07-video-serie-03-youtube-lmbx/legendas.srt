@@ -1,0 +1,187 @@
+1
+00:00:00,400 --> 00:00:02,560
+Compras do dia a dia não precisam de
+
+2
+00:00:02,560 --> 00:00:04,080
+um processo longo
+
+3
+00:00:04,080 --> 00:00:08,110
+Veja como funciona o LMBX Compras Expressas
+
+4
+00:00:08,460 --> 00:00:10,970
+Primeiro o problema
+
+5
+00:00:11,320 --> 00:00:14,200
+Toda semana o órgão repete compras do dia
+
+6
+00:00:14,200 --> 00:00:15,080
+a dia
+
+7
+00:00:15,080 --> 00:00:17,520
+e cada uma pede o mesmo esforço de
+
+8
+00:00:17,520 --> 00:00:20,790
+pesquisa cotação e processo
+
+9
+00:00:21,140 --> 00:00:24,060
+O LMBX usa o credenciamento
+
+10
+00:00:24,060 --> 00:00:28,740
+previsto no artigo 79 da Lei 14.133
+
+11
+00:00:28,740 --> 00:00:31,540
+para reunir fornecedores prontos para atender
+
+12
+00:00:31,540 --> 00:00:33,170
+o órgão
+
+13
+00:00:33,440 --> 00:00:36,750
+Agora o passo a passo do órgão
+
+14
+00:00:37,100 --> 00:00:40,433
+Primeiro o órgão publica o credenciamento
+
+15
+00:00:40,433 --> 00:00:44,170
+e os fornecedores interessados se credenciam
+
+16
+00:00:44,440 --> 00:00:47,800
+Os credenciados cadastram ofertas com fotos
+
+17
+00:00:47,800 --> 00:00:51,400
+especificações frete para o endereço do órgão
+
+18
+00:00:51,400 --> 00:00:53,750
+e prazo de pagamento
+
+19
+00:00:54,020 --> 00:00:56,820
+O sistema ranqueia as ofertas aptas
+
+20
+00:00:56,820 --> 00:00:59,780
+usando critérios fixos e uma nota para cada
+
+21
+00:00:59,780 --> 00:01:01,410
+fornecedor
+
+22
+00:01:01,680 --> 00:01:04,240
+O órgão monta o carrinho e envia para
+
+23
+00:01:04,240 --> 00:01:06,107
+a aprovação da autoridade
+
+24
+00:01:06,107 --> 00:01:08,510
+com o frete detalhado
+
+25
+00:01:08,780 --> 00:01:10,180
+Depois da compra
+
+26
+00:01:10,180 --> 00:01:11,930
+vem a entrega
+
+27
+00:01:12,280 --> 00:01:14,760
+A entrega é registrada no sistema
+
+28
+00:01:14,760 --> 00:01:17,440
+com recebimento provisório e recebimento
+
+29
+00:01:17,440 --> 00:01:19,110
+definitivo
+
+30
+00:01:19,380 --> 00:01:22,873
+Cada recebimento gera um comprovante em PDF
+
+31
+00:01:22,873 --> 00:01:26,610
+e o órgão ainda avalia o produto recebido
+
+32
+00:01:26,880 --> 00:01:29,310
+Agora a formalização
+
+33
+00:01:29,660 --> 00:01:33,140
+Cada pedido pago vira uma inexigibilidade
+
+34
+00:01:33,140 --> 00:01:34,580
+artigo 74
+
+35
+00:01:34,580 --> 00:01:35,900
+inciso quarto
+
+36
+00:01:35,900 --> 00:01:39,050
+publicada automaticamente no PNCP
+
+37
+00:01:39,400 --> 00:01:41,750
+E o lado do fornecedor
+
+38
+00:01:42,100 --> 00:01:45,180
+O fornecedor credenciado expõe seus produtos
+
+39
+00:01:45,180 --> 00:01:46,500
+em uma vitrine
+
+40
+00:01:46,500 --> 00:01:49,810
+onde os órgãos encontram as ofertas
+
+41
+00:01:50,080 --> 00:01:53,280
+A nota considera o histórico das entregas
+
+42
+00:01:53,280 --> 00:01:56,270
+Quem entrega bem sobe no ranking
+
+43
+00:01:56,540 --> 00:01:59,340
+Quer ver o LMBX funcionando para o seu
+
+44
+00:01:59,340 --> 00:02:00,180
+órgão?
+
+45
+00:02:00,180 --> 00:02:03,020
+Peça uma demonstração no site da Licita Mais
+
+46
+00:02:03,020 --> 00:02:04,020
+Brasil
+
+47
+00:02:04,020 --> 00:02:05,930
+Até o próximo vídeo

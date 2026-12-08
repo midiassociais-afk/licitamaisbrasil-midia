@@ -1,0 +1,311 @@
+1
+00:00:00,400 --> 00:00:03,440
+Sete novidades acabam de chegar à Licita Mais
+
+2
+00:00:03,440 --> 00:00:04,400
+Brasil
+
+3
+00:00:04,400 --> 00:00:06,400
+Veja o que muda na rotina de compras
+
+4
+00:00:06,400 --> 00:00:07,710
+do seu órgão
+
+5
+00:00:08,060 --> 00:00:09,740
+Primeira novidade:
+
+6
+00:00:09,740 --> 00:00:12,890
+o LMBX Compras Expressas
+
+7
+00:00:13,240 --> 00:00:16,787
+O LMBX funciona por credenciamento
+
+8
+00:00:16,787 --> 00:00:21,987
+com base no artigo 79 da Lei 14.133
+
+9
+00:00:21,987 --> 00:00:25,160
+Os fornecedores cadastram ofertas com fotos e
+
+10
+00:00:25,160 --> 00:00:27,430
+frete para o seu endereço
+
+11
+00:00:27,700 --> 00:00:30,340
+O sistema ranqueia as ofertas aptas
+
+12
+00:00:30,340 --> 00:00:32,580
+e o pedido segue para a aprovação da
+
+13
+00:00:32,580 --> 00:00:34,690
+autoridade competente
+
+14
+00:00:34,960 --> 00:00:37,800
+Depois vêm o recebimento provisório e o
+
+15
+00:00:37,800 --> 00:00:39,160
+definitivo
+
+16
+00:00:39,160 --> 00:00:42,480
+A formalização é automática no PNCP
+
+17
+00:00:42,480 --> 00:00:44,280
+como inexigibilidade
+
+18
+00:00:44,280 --> 00:00:45,720
+artigo 74
+
+19
+00:00:45,720 --> 00:00:47,470
+inciso quarto
+
+20
+00:00:47,820 --> 00:00:49,540
+Segunda novidade:
+
+21
+00:00:49,540 --> 00:00:52,090
+a nova Pesquisa de Preços
+
+22
+00:00:52,440 --> 00:00:55,080
+A plataforma tem uma base própria
+
+23
+00:00:55,080 --> 00:00:59,507
+com compras do PNCP e do Compras.gov.br
+
+24
+00:00:59,507 --> 00:01:03,110
+para você pesquisar preços em um só lugar
+
+25
+00:01:03,380 --> 00:01:06,260
+Dá para pesquisar por planilha e receber até
+
+26
+00:01:06,260 --> 00:01:09,650
+cinco amostras de preço para cada item
+
+27
+00:01:09,920 --> 00:01:12,480
+O mapa de preços sai em Word
+
+28
+00:01:12,480 --> 00:01:14,280
+Excel e PDF
+
+29
+00:01:14,280 --> 00:01:17,387
+Há ainda a análise pelo IPCA e
+
+30
+00:01:17,387 --> 00:01:18,480
+para medicamentos
+
+31
+00:01:18,480 --> 00:01:20,830
+o teto da CMED
+
+32
+00:01:21,180 --> 00:01:22,900
+Terceira novidade:
+
+33
+00:01:22,900 --> 00:01:25,370
+o Painel de Monitoramento
+
+34
+00:01:25,720 --> 00:01:28,920
+O painel avisa quando um processo está parado
+
+35
+00:01:28,920 --> 00:01:31,000
+para o seu órgão agir antes que o
+
+36
+00:01:31,000 --> 00:01:32,710
+prazo escape
+
+37
+00:01:32,980 --> 00:01:34,940
+Você acompanha a economia
+
+38
+00:01:34,940 --> 00:01:36,500
+a competitividade
+
+39
+00:01:36,500 --> 00:01:39,620
+os contratos e atas que estão vencendo e
+
+40
+00:01:39,620 --> 00:01:42,530
+compara o PCA com a execução
+
+41
+00:01:42,880 --> 00:01:44,360
+Quarta novidade:
+
+42
+00:01:44,360 --> 00:01:46,590
+a fase interna guiada
+
+43
+00:01:46,940 --> 00:01:48,900
+A tela é dividida:
+
+44
+00:01:48,900 --> 00:01:51,620
+você preenche de um lado e acompanha a
+
+45
+00:01:51,620 --> 00:01:54,170
+prévia do documento do outro
+
+46
+00:01:54,440 --> 00:01:57,760
+A cota para microempresas entra automática no
+
+47
+00:01:57,760 --> 00:01:59,200
+termo de referência
+
+48
+00:01:59,200 --> 00:02:01,880
+e a intenção de registro de preços segue
+
+49
+00:02:01,880 --> 00:02:03,750
+para o PNCP
+
+50
+00:02:04,020 --> 00:02:06,660
+A plataforma também cuida da carona e dos
+
+51
+00:02:06,660 --> 00:02:08,980
+contratos com saldo da ata
+
+52
+00:02:08,980 --> 00:02:12,290
+sempre pensando no maior retorno econômico
+
+53
+00:02:12,640 --> 00:02:14,280
+Quinta novidade:
+
+54
+00:02:14,280 --> 00:02:16,270
+sessão e segurança
+
+55
+00:02:16,620 --> 00:02:20,060
+Os recursos seguem o artigo 165 da Lei
+
+56
+00:02:20,060 --> 00:02:24,820
+14.133 e o sistema avisa quando um pedido
+
+57
+00:02:24,820 --> 00:02:28,010
+de esclarecimento fica sem resposta
+
+58
+00:02:28,280 --> 00:02:30,680
+O IP e a porta de cada ação
+
+59
+00:02:30,680 --> 00:02:32,240
+ficam registrados
+
+60
+00:02:32,240 --> 00:02:35,560
+e as decisões acontecem em horário comercial
+
+61
+00:02:35,560 --> 00:02:39,190
+Você ainda habilita todos com um clique
+
+62
+00:02:39,460 --> 00:02:41,100
+Sexta novidade:
+
+63
+00:02:41,100 --> 00:02:42,930
+as integrações
+
+64
+00:02:43,280 --> 00:02:45,920
+A plataforma se integra ao AUDESP
+
+65
+00:02:45,920 --> 00:02:47,040
+em São Paulo
+
+66
+00:02:47,040 --> 00:02:48,000
+ao SIM-AM
+
+67
+00:02:48,000 --> 00:02:48,960
+no Paraná
+
+68
+00:02:48,960 --> 00:02:51,150
+e ao Transferegov
+
+69
+00:02:51,500 --> 00:02:53,140
+Sétima novidade:
+
+70
+00:02:53,140 --> 00:02:55,690
+o que chega para os fornecedores
+
+71
+00:02:56,040 --> 00:02:58,400
+Os fornecedores contam com a Central de
+
+72
+00:02:58,400 --> 00:02:59,880
+Aprendizagem:
+
+73
+00:02:59,880 --> 00:03:00,840
+vinte trilhas
+
+74
+00:03:00,840 --> 00:03:03,270
+com certificado ao final
+
+75
+00:03:03,540 --> 00:03:05,860
+Quer ver tudo isso funcionando?
+
+76
+00:03:05,860 --> 00:03:08,660
+Peça uma demonstração no site da Licita Mais
+
+77
+00:03:08,660 --> 00:03:09,660
+Brasil
+
+78
+00:03:09,660 --> 00:03:11,410
+Até o próximo vídeo
